@@ -20,6 +20,6 @@ while True:
             reply[i]|=reply_buffer[i*3+1]
     print ("Co2 = ", reply[0])
     print ("\n")
-    print("TVOC = ", reply[1])
+    print("VOC = ", reply[1])
     print ("\n")
     time.sleep(.2)
